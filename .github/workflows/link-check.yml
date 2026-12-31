@@ -10,6 +10,7 @@ on:
       - 'README.md'
       - 'README.en.md'
       - 'docs/**'
+      - '.github/workflows/link-check.yml'
 
 jobs:
   link-checker:
@@ -19,7 +20,8 @@ jobs:
       - name: Link Checker
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress --accept 200,204,301,302,403,429 README.md README.en.md docs/*.md
+          # gemini.google.com returns HTTP/2 protocol errors to lychee on GitHub Actions runners (false positive)
+          args: --verbose --no-progress --accept 200,204,301,302,308,403,429 --exclude '^https://gemini\.google\.com/?$' README.md README.en.md docs/*.md
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
