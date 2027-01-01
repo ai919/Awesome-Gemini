@@ -1,6 +1,6 @@
 # 🧪 最新模型与生态实战案例
 
-> 返回主指南：[README.md](../README.md) · 核验日期：`2026-12-31`
+> 返回主指南：[README.md](../README.md) · 核验日期：`2027-01-01`
 > 收录标准：只收当前主力模型（Gemini 4 Carbon / Neon / Hydrogen / Helium、Gemini Titanium、Genie 4、Gemini Live、Gemma 4）的分工方法、官方案例与可核验开源项目；实测与未实测明确区分。模型换代后旧案例移入文末历史归档。
 
 ---
@@ -11,14 +11,15 @@
 
 | 模型 | 发布时间 | 定位 | 推荐使用场景 |
 | :--- | :--- | :--- | :--- |
-| **Gemini 4 Carbon** | 2026-11-10 | 最高档深度推理旗舰（AI Ultra 可用） | 复杂系统架构、跨仓难题攻坚、科研与高难度多步规划 |
+| **Gemini 4 Argon** | 2026-10-13 全球可用（10-01 公布） | Gemini 4 家族首个前沿模型，编程/金融/法律/科研深水任务 | API 与 Pro/Ultra 订阅中的长程推理（后被 Carbon/Neon 分工覆盖） |
+| **Gemini 4 Carbon** | 2026-11-10 全面可用（10-28 公布） | 最高档深度推理旗舰（AI Ultra 可用） | 复杂系统架构、跨仓难题攻坚、科研与高难度多步规划 |
 | **Gemini 4 Neon** | 2026-11-18 | 复杂编程与深度分析主力（AI Pro 可用） | 日常重度写代码、长文档深度拆解、性价比最高的主力档 |
 | **Gemini 4 Hydrogen** | 2026-11-12 | 高速 Agentic 执行 | 高频工具调用、多步自动化子任务、批处理管线 |
 | **Gemini Helium** | 2026-12-18 | Hydrogen 日常高速迭代版 | 网页/App 快速问答、低延迟对话与高频 API 调用 |
-| **Gemini Titanium** | 2026 | 网络安全专用端点 | 漏洞分析、安全审计等受控专业场景 |
+| **Gemini Titanium** | 2026-12 | 前沿网络安全模型，仅 Fairwind Beacon 批准伙伴（partner-only，非公众订阅） | 漏洞发现与防御等受控专业场景 |
 
 > [!NOTE]
-> 以上定位整理自 Google 官方博客与公开资料（2026-12-31 核验），具体 API 模型 ID、上下文长度与计费请以 [ai.google.dev](https://ai.google.dev/) 最新模型页为准。
+> 以上定位整理自 Google 官方博客与公开资料（2027-01-01 核验；Helium 官方名不带「4」，API $1.50/$7.50 每百万 token），具体 API 模型 ID、上下文长度与计费请以 [ai.google.dev](https://ai.google.dev/) 最新模型页为准。
 
 ---
 

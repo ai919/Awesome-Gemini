@@ -18,7 +18,7 @@
 
 > **这份指南解决三个问题**：① 新手分不清 Gemini 网页版、AI Studio、NotebookLM、Workspace 与各种新模型命名，怕买贵或踩假站代充坑；② 创作者想一站式玩转 Nano Banana / Imagen 生图、Veo 3.1 视频、Lyria 4 音乐与 Genie 4 世界模型；③ 开发者要在 Gemini API 新 SDK、Gemini CLI、Antigravity、ADK、A2A 与 Gemma 4 本地部署里选对不返工的路线。每条关键信息标注核验日期，实测与未实测分开写。
 >
-> 🆕 **最近更新（2026-12-31 v1.0 创刊）**：完成 Google AI 全生态旗舰骨架与 10 篇深度专题文档上线，涵盖 Gemini 4 家族（Carbon / Neon / Hydrogen / Helium）、Genie 4 实时世界模型、Gemini Notebook（原 NotebookLM）、Gemini CLI / Antigravity / ADK / A2A、Gemma 4 本地部署与每日自动雷达底座。
+> 🆕 **最近更新（2027-01-01 首班事实审计）**：对 Gemini 4 家族命名、Genie 4、Gemini Notebook 更名、订阅价格与免费额度逐条对 Google 官方核验——补入漏收的 **Gemini 4 Argon**、Nano Banana 3（12-08）/ Lyria 4（12-15）新闻，Carbon 区分 10-28 公布与 11-10 全面可用，订阅修正为 Plus $4.99 / Pro $19.99（5 TB）/ Ultra 5x $99.99·20x $199.99（美区，2027-01-01 核验，以官网为准）。
 >
 > ⭐ 如果这份指南帮你省了时间，点一颗 Star 就是最好的支持，也能让你在 GitHub 收藏里随时找回它。
 
@@ -56,7 +56,7 @@
 ## ⭐ 先看这 10 条（编辑精选）
 
 1. **只认官方域名**（`gemini.google.com` / `aistudio.google.com` / `notebook.google.com` / `ai.google.dev`），远离镜像站、共享号池与低价黑卡代充——[避坑清单](docs/getting-started.md)
-2. **Gemini 4 四档别混用**：日常高速选 **Helium**，复杂编程/深度分析主力选 **Neon**（AI Pro），最高难推理攻坚才上 **Carbon**（AI Ultra），高频 Agent 子任务用 **Hydrogen**——[选型表](docs/model-cases.md)
+2. **Gemini 4 家族别混用**：日常高速选 **Helium**（2026-12-18 发布，官方名不带「4」），复杂编程/深度分析主力选 **Neon**（AI Pro），最高难推理攻坚才上 **Carbon**（AI Ultra），高频 Agent 子任务用 **Hydrogen**；更早的 **Argon**（2026-10-13 全球可用）仍在 API/订阅中——[选型表](docs/model-cases.md)
 3. **AI Studio 免费档与网页订阅是两套账本**：免费档 API $0 起步但限 RPM，且**输入可能用于改进产品**；涉密数据务必切付费 API 或 Vertex AI——[隐私与计费](docs/getting-started.md)
 4. **NotebookLM 已演进为 Gemini Notebook**（新入口 `notebook.google.com`），配合官方引用角标是普通人最稳的防幻觉知识库——[高效工作流](docs/notebooklm-workspace.md)
 5. **⚠️ 写代码别再装旧版 `google-generativeai`**：已全面转向新一代统一 SDK **`google-genai`**（Python / JS 双端）——[开发部署指南](docs/dev-and-deploy.md)
@@ -89,12 +89,16 @@
 
 | 日期 | 动态 | 一句话 | 出处 |
 | :--- | :--- | :--- | :--- |
-| 2026-12-18 | **Gemini Helium 发布** | 面向日常高速执行的 Hydrogen 迭代版上线 Gemini App 与 API | [Google 官方博客](https://blog.google/) |
+| 2026-12-18 | **Gemini Helium 发布** | 高速高量工作负载模型，API $1.50/$7.50 每百万 token，上线 Gemini App/API/Antigravity | [Google 官方博客](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=) |
+| 2026-12-15 | **Lyria 4 发布** | 时间戳分段、多轨 stem 编辑的音乐协同创作模型，上线 Flow Music/API/AI Studio | [Google 官方博客](https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/) |
+| 2026-12-09 | **AI Ultra 第三方编程 Agent 试点** | Ultra 订阅可在 Amp/OpenCode/Pi 等合格工具中用 Gemini 4，试点至 2027-01-09 | [Google 官方博客](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) |
+| 2026-12-08 | **Nano Banana 3 发布** | 对象级精准编辑、透明背景、最高 8K 放大，上线 Gemini 生图 | [Google 官方博客](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) |
 | 2026-11-19 | **Genie 4 开放 API 与 AI Studio** | 实时交互世界模型面向开发者开放（API / Google AI Studio） | [ai.google.dev](https://ai.google.dev/) |
 | 2026-11-18 | **Gemini 4 Neon 发布** | 面向复杂编程与深度分析的高性价比主力模型（Google AI Pro 可用） | [Google DeepMind](https://deepmind.google/) |
 | 2026-11-18 | **Genie 4 扩展至 Project Genie** | Google AI Ultra 订阅用户可体验实时交互世界生成 | Google 官方博客 |
 | 2026-11-12 | **Gemini 4 Hydrogen 发布** | 高速 Agentic 执行模型上线，适合高频工具调用与工作流 | Google 官方博客 |
-| 2026-11-10 | **Gemini 4 Carbon 发布** | Gemini 4 家族最高档深度推理旗舰（Google AI Ultra 可用） | Google DeepMind |
+| 2026-11-10 | **Gemini 4 Carbon 全面可用** | 2026-10-28 公布（先供网络防御伙伴），11-10 起 API/Ultra 可用，家族最高档推理旗舰 | Google DeepMind |
+| 2026-10-13 | **Gemini 4 Argon 全球可用** | 2026-10-01 公布，Gemini 4 家族首个前沿模型，API 与 Pro/Ultra 订阅可用 | [Google 官方博客](https://blog.google/intl/en-mena/product-updates/explore-get-answers/gemini-4-argon-built-to-solve-your-hardest-problems/) |
 | 2026-10-27 | **Genie 4 正式公布** | DeepMind 发布下一代实时交互世界基础模型 | Google DeepMind |
 
 其他官方动态源：[Google Cloud 博客](https://cloud.google.com/blog)
@@ -133,12 +137,12 @@
 
 完整选档解析、AI Studio 免费档与隐私边界、防假站避坑清单见 👉 **[docs/getting-started.md](docs/getting-started.md)**。
 
-| 档位 | 参考价（2026-12-31 核验，以官网为准） | 核心亮点 |
+| 档位 | 参考价（美区，2027-01-01 核验，以官网为准） | 核心亮点 |
 | :--- | :--- | :--- |
-| **Free** | `$0 / 月` | 基础 Flash + 有限 Pro 额度、15 GB 存储（输入可能用于改进产品） |
-| **Google AI Plus** | `$4.99–$7.99 / 月` | 更高 Flash/Pro 与生图额度、400 GB 存储（视地区与活动） |
-| **Google AI Pro** | `$19.99 / 月` | 高额度前沿模型（含 Neon）、Deep Research、增强 Gemini Notebook、Workspace 集成、2 TB+ 存储 |
-| **Google AI Ultra** | `5x 约 $99.99–$100 / 月` · `20x $199.99 / 月` | 5x/20x 用量、Carbon/Neon 前沿权限、Antigravity 优先权、Project Genie、20 TB 存储与 YouTube Premium 权益 |
+| **Free** | `$0 / 月` | 基础模型额度（Hydrogen/Helium 免费 API 档约 20 次/日·项目，以 AI Studio 限额页为准）、15 GB 存储（输入可能用于改进产品） |
+| **Google AI Plus** | `$4.99 / 月` | 更高用量与生图额度、400 GB 存储（地区价格不同） |
+| **Google AI Pro** | `$19.99 / 月` | 高额度前沿模型（含 Neon）、Deep Research、增强 Gemini Notebook、Workspace 集成、5 TB 存储 |
+| **Google AI Ultra** | `5x $99.99 / 月` · `20x $199.99 / 月` | 5x/20x 用量（相对 Pro）、Carbon/Neon 前沿权限、Antigravity 优先权、Project Genie、20 TB / 30 TB 存储与 YouTube Premium 权益 |
 | **AI Studio API Free Tier** | `$0` | 低 RPM 免费原型开发（数据可能用于改进产品）；付费按量解锁缓存、Batch 5 折与隐私保护 |
 
 ---

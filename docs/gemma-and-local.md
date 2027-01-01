@@ -1,6 +1,6 @@
 # 🔓 Gemma 开源模型与端侧/本地部署
 
-> 返回主指南：[README.md](../README.md) · 核验日期：`2026-12-31`
+> 返回主指南：[README.md](../README.md) · 核验日期：`2027-01-01`
 
 如果你想**完全离线运行、零 API 账单、数据绝对不出本地**，Google DeepMind 的 **Gemma 开源权重家族** 是非常能打的选择——覆盖从手机/边缘端到工作站/云端的全尺寸谱系。
 
@@ -9,7 +9,7 @@
 ## 一、Gemma 4 家族与官方入口
 
 - **[Gemma 官方主页](https://ai.google.dev/gemma)** `☁️ 官方` `🔓 开源` `📱 端侧/本地` — 模型下载、许可说明与最新 **Gemma 4** 多模态家族总入口。
-- **Gemma 4 核心亮点（2026 年中发布）**：强化推理与 Agentic 工作流能力，引入统一多模态变体（支持文本、图像与音频输入），同时衍生 **MedGemma 2**（医疗垂直）、**EmbeddingGemma 2**（向量检索）等专项分支。
+- **Gemma 4 核心亮点（2026 年中发布）**：强化推理与 Agentic 工作流能力，引入统一多模态变体（支持文本、图像与音频输入），同时衍生 **EmbeddingGemma 2**（2026-10-06，多模态向量检索）、**MedGemma 2** 与 **CellGemma**（2026-12，医疗/细胞生物学垂直）等专项分支。
 - **[google-deepmind/gemma](https://github.com/google-deepmind/gemma)** `☁️ 官方` `🔓 开源` — 5,988 星，Apache-2.0（2026-12-31 核验）。Google DeepMind 官方 Gemma 开源代码库。
 - **[google-gemma/cookbook](https://github.com/google-gemma/cookbook)** `☁️ 官方` `🔓 开源` — 4,222 星，Apache-2.0（2026-12-31 核验）。官方实战指南、量化、微调与推理示例集合。
 - **[google-gemma/gemma-translator](https://github.com/google-gemma/gemma-translator)** `☁️ 官方` `🔓 开源` — 1,705 星，Apache-2.0（2026-12-31 核验）。基于 Gemma 的轻量级翻译示例项目。

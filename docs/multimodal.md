@@ -1,6 +1,6 @@
 # 🎨 多模态创作指南（图 / 视频 / 音乐 / 世界模型）
 
-> 返回主指南：[README.md](../README.md) · 核验日期：`2026-12-31`
+> 返回主指南：[README.md](../README.md) · 核验日期：`2027-01-01`
 
 Google AI 在多模态创作上的优势在于**全家桶协同 + 原生音视频理解与生成**，从单张修图到带原生音效的高清视频、多轨音乐甚至实时交互世界都能一条龙跑通。
 
@@ -10,9 +10,9 @@ Google AI 在多模态创作上的优势在于**全家桶协同 + 原生音视�
 
 | 赛道 | 模型 / 名称 | 核心能力亮点 | 常见入口 |
 | :--- | :--- | :--- | :--- |
-| **生图与精确编辑** | **Imagen 4**（企业/API）/ **Nano Banana 3**（消费级生态） | 高质感文生图、文字排版增强、对象级精准局部编辑与角色一致性 | [Gemini](https://gemini.google.com/) · [Vertex AI](https://cloud.google.com/vertex-ai) |
+| **生图与精确编辑** | **Imagen 4**（企业/API）/ **Nano Banana 3**（2026-12-08 发布，消费级生态） | 高质感文生图、文字排版增强、对象级精准局部编辑与角色一致性 | [Gemini](https://gemini.google.com/) · [Vertex AI](https://cloud.google.com/vertex-ai) |
 | **视频生成** | **Veo 3 / 3.1**（如 `veo-3.1-generate-001`） | 电影级高清/4K 视频、**原生音频与语音生成**、首尾帧过渡、视频续写 | [Google AI Studio](https://aistudio.google.com/) · Vertex AI |
-| **音乐创作** | **Lyria 4** | 从一句话出歌进化到支持时间戳控制的多轨音乐协同制作 | [Google 官方博客](https://blog.google/) |
+| **音乐创作** | **Lyria 4**（2026-12-15 发布） | 时间戳分段、stem 编辑的多轨音乐协同制作，上线 Flow Music/API/AI Studio（Gemini App 先供 Ultra） | [Google 官方博客](https://blog.google/) |
 | **实时世界模型** | **Genie 4** | 从文本或参考图实时生成可交互的虚拟世界（2026-11 已开放 API 与 AI Studio） | [Google DeepMind](https://deepmind.google/) · AI Studio |
 
 ---

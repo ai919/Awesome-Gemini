@@ -17,6 +17,8 @@ A curated, continuously maintained guide to the entire Google AI ecosystem — c
 </div>
 
 > ℹ️ The full guide is maintained in Chinese; this page is the English overview with the same curated picks. Issues and PRs in English are always welcome.
+>
+> 🆕 **Last updated 2027-01-01 (fact audit)**: verified Gemini 4 family naming, Genie 4, the NotebookLM → Gemini Notebook rename, and US subscription prices against Google official pages — added the previously missing **Gemini 4 Argon**, Nano Banana 3 (Dec 8) and Lyria 4 (Dec 15); Carbon announced Oct 28, generally available Nov 10; Plus $4.99 / Pro $19.99 (5 TB) / Ultra 5x $99.99 · 20x $199.99 per month (check official page).
 
 ---
 
