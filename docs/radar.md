@@ -30,7 +30,7 @@
 
 <!-- AUTO-RADAR:START -->
 
-## 🤖 自动雷达（2027-01-01 更新）
+## 🤖 自动雷达（2027-01-02 更新）
 
 本仓当前 **1 stars / 0 forks**（目标 1000 stars）。
 
@@ -38,20 +38,20 @@
 
 | 项目 | 星数 | 简介 |
 | :--- | :--- | :--- |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 48,451 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo… |
-| [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) | 4,328 | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
-| [yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas) · [官网](https://yushu-ing.github.io/MacOverseas/) | 2,050 | 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Ge… |
-| [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) | 1,522 | GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Cla… |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 48,943 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo… |
+| [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) | 4,357 | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
+| [yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas) · [官网](https://yushu-ing.github.io/MacOverseas/) | 2,060 | 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Ge… |
+| [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) | 1,542 | GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Cla… |
 | [xuliang2024/lowb](https://github.com/xuliang2024/lowb) · [官网](https://lowb.cc) | 1,520 | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、C… |
-| [realMatthewhsu/folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp) · [官网](https://folkbench.com) | 1,233 | Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、… |
-| [Valen-Team/Valen-Skydive](https://github.com/Valen-Team/Valen-Skydive) · [官网](https://valen-team.github.io/open-skydive/) | 926 | Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. St… |
-| [mingzi206-gh/GemBridge](https://github.com/mingzi206-gh/GemBridge) · [官网](https://pypi.org/project/gembridge/) | 866 | Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Re… |
-| [xsser/agx](https://github.com/xsser/agx) | 855 | 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into An… |
-| [Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills) | 770 | Agent skills for making games people click on, built on Intelfy's free game data API. Firs… |
-| [Jverma6071/vertex-ai-sdk](https://github.com/Jverma6071/vertex-ai-sdk) · [官网](https://jverma6071.github.io/vertex-ai-sdk/) | 631 | For ML engineers building on Google Cloud, Vertex AI SDK is the Python library that calls … |
-| [dongsheikh27/google-adk](https://github.com/dongsheikh27/google-adk) · [官网](https://dongsheikh27.github.io/google-adk/) | 625 | Google Adk is Google's open agent development kit for building AI agents across Windows an… |
-| [kyegomez/Open-Neon](https://github.com/kyegomez/Open-Neon) · [官网](https://kyegomez.com) | 582 | A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired … |
-| [erdemozkan/vlc-live-subs](https://github.com/erdemozkan/vlc-live-subs) · [官网](https://bristolwrites.com/vlclivesubs/) | 247 | Live translated subtitles for any stream or video in VLC, made offline on your own compute… |
-| [rohitrppatil9188/ferrous-llm](https://github.com/rohitrppatil9188/ferrous-llm) | 133 | From-scratch pure Rust (0 crates) + custom CUDA PTX + AVX-512 LLM & sparse MoE inference e… |
+| [realMatthewhsu/folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp) · [官网](https://folkbench.com) | 1,413 | Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、… |
+| [Valen-Team/Valen-Skydive](https://github.com/Valen-Team/Valen-Skydive) · [官网](https://valen-team.github.io/valen-skydive/) | 945 | Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. St… |
+| [mingzi206-gh/GemBridge](https://github.com/mingzi206-gh/GemBridge) · [官网](https://pypi.org/project/gembridge/) | 871 | Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Re… |
+| [xsser/agx](https://github.com/xsser/agx) | 861 | 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into An… |
+| [cscsearching/ai-api-price-calculator](https://github.com/cscsearching/ai-api-price-calculator) · [官网](https://getcheapai.dev/) | 812 | AI中转站推荐与测评｜大模型API中转站排行榜与价格对比。Claude Code中转站怎么选？Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查… |
+| [Jverma6071/vertex-ai-sdk](https://github.com/Jverma6071/vertex-ai-sdk) · [官网](https://jverma6071.github.io/vertex-ai-sdk/) | 695 | For ML engineers building on Google Cloud, Vertex AI SDK is the Python library that calls … |
+| [dongsheikh27/google-adk](https://github.com/dongsheikh27/google-adk) · [官网](https://dongsheikh27.github.io/google-adk/) | 685 | Google Adk is Google's open agent development kit for building AI agents across Windows an… |
+| [kyegomez/Open-Neon](https://github.com/kyegomez/Open-Neon) · [官网](https://kyegomez.com) | 602 | A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired … |
+| [erdemozkan/vlc-live-subs](https://github.com/erdemozkan/vlc-live-subs) · [官网](https://bristolwrites.com/vlclivesubs/) | 266 | Live translated subtitles for any stream or video in VLC, made offline on your own compute… |
+| [rohitrppatil9188/ferrous-llm](https://github.com/rohitrppatil9188/ferrous-llm) | 152 | Local GGUF inference for low-VRAM NVIDIA GPUs on Windows and Linux. From-scratch Rust with… |
 
 <!-- AUTO-RADAR:END -->
